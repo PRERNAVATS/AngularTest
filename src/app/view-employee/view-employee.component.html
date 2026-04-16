@@ -1,0 +1,25 @@
+<section class="m-3">
+
+  <h2 class="text-center mb-3">Employee List</h2>
+
+  <table class="table table-bordered table-striped table-hover text-center">
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Salary</th>
+        <th>DOJ</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let e of employees">
+        <td>{{ e.empId }}</td>
+        <td>{{ e.empName | titlecase }}</td>
+        <td>{{ e.sal | currency:'INR' }}</td>
+        <td>{{ e.doj | date:'dd-MMM-yyyy' }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+</section>
